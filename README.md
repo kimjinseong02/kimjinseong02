@@ -1,7 +1,7 @@
 <div align="center">
 
 <img src="banner.png" width="700" />
-type=waving&color=0:7BE0C3,100:3FB8AF&height=200&section=header&text=Hello%20World!&fontSize=60&fontColor=ffffff&fontAlignY=35" />
+
 
 ### 원광대학교 재학중인 김진성입니다 👋
 
