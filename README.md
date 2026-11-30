@@ -46,7 +46,7 @@
 | 프로젝트 | 설명 | 사용 기술 |
 |------|------|------|
 | 👕 [iTshirt](https://github.com/kimjinseong02/iTshirt) | IT인을 위한 티셔츠 쇼핑몰 오픈소스 | Sourcetree, Visual Studio Code |
-| 🏃‍♂️ 강의실까지이동 | 학사모 장애물을 피해 강의실까지 가는 지각 피하기 게임 (팀 프로젝트, 기획 담당) | C#, Windows Forms |
+| 🏃‍♂️ [강의실까지이동](https://github.com/kimjinseong02/windows-programming) | 학사모 장애물을 피해 강의실까지 가는 지각 피하기 게임 (팀 프로젝트, 기획 담당) | C#, Windows Forms |
 
 ## 📊 깃허브 활동 통계
 
