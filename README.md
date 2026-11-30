@@ -1,16 +1,51 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**kimjinseong02/kimjinseong02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7BE0C3,100:3FB8AF&height=200&section=header&text=Hello%20World!&fontSize=60&fontColor=ffffff&fontAlignY=35" />
 
-Here are some ideas to get you started:
+### 원광대학교 재학중인 김진성입니다 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+## 🙋‍♂️ About Me
+
+- 🎓 원광대학교 컴퓨터소프트웨어공학과 2학년 재학 중
+- 📂 과제와 프로젝트 코드를 깃허브로 정리하고, 할 일도 깃허브로 관리해요
+- 🚴 취미: 자전거 타기, 등산, 게임
+- 🍓 좋아하는 음식: 딸기 디저트, 에그타르트
+
+## 🛠️ Tech Stack
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+
+## 🧰 Tools
+
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+## 📅 To-Do
+
+깃허브 Issues로 한 달 할 일을 관리하고 있어요.
+
+👉 [12월 할 일 체크리스트 보러 가기](https://github.com/kimjinseong02/todo/issues/1)
+
+## 📁 Projects
+
+| 프로젝트 | 설명 | 사용 기술 |
+|------|------|------|
+| 👕 [iTshirt](https://github.com/kimjinseong02/iTshirt) | IT인을 위한 티셔츠 쇼핑몰 오픈소스 | 사용 기술 입력 |
+| 🏃‍♂️ 강의실까지이동 | 학사모 장애물을 피해 강의실까지 가는 지각 피하기 게임 (팀 프로젝트, 기획 담당) | C#, Windows Forms |
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=kimjinseong02&show_icons=true&hide_border=true" height="160" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kimjinseong02&layout=compact&hide_border=true" height="160" />
+
+<img src="https://streak-stats.demolab.com?user=kimjinseong02&hide_border=true" />
+
+</div>
