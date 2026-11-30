@@ -2,7 +2,6 @@
 
 <img src="banner.png" width="700" />
 
-
 ### 원광대학교 재학중인 김진성입니다 👋
 
 </div>
@@ -26,6 +25,8 @@
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Sourcetree](https://img.shields.io/badge/Sourcetree-0052CC?style=for-the-badge&logo=sourcetree&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 
 ## 📅 To-Do
 
@@ -37,7 +38,7 @@
 
 | 프로젝트 | 설명 | 사용 기술 |
 |------|------|------|
-| 👕 [iTshirt](https://github.com/kimjinseong02/iTshirt) | IT인을 위한 티셔츠 쇼핑몰 오픈소스 | 사용 기술 입력 |
+| 👕 [iTshirt](https://github.com/kimjinseong02/iTshirt) | IT인을 위한 티셔츠 쇼핑몰 오픈소스 | Sourcetree, Visual Studio Code |
 | 🏃‍♂️ 강의실까지이동 | 학사모 장애물을 피해 강의실까지 가는 지각 피하기 게임 (팀 프로젝트, 기획 담당) | C#, Windows Forms |
 
 ## 📊 GitHub Stats
