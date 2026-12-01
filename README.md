@@ -32,6 +32,9 @@
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
+![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
 
 ## 🧰 Tools
 
@@ -39,6 +42,7 @@
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Sourcetree](https://img.shields.io/badge/Sourcetree-0052CC?style=for-the-badge&logo=sourcetree&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 
@@ -75,6 +79,22 @@
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kimjinseong02&layout=compact&theme=radical&locale=kr)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=kimjinseong02&theme=radical&locale=ko)
+
+</div>
+
+## 🧩 이 프로필에 사용한 오픈소스
+
+| 기능 | 오픈소스 |
+|------|------|
+| 🐍 잔디 먹는 뱀 | [Platane/snk](https://github.com/Platane/snk) |
+| ⌨️ 타이핑 효과 | [readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg) |
+| 🏷️ 배지 | [shields.io](https://shields.io) |
+| 📊 활동 통계 | [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) |
+| 🔥 연속 기여 | [github-readme-streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats) |
+| 🏆 트로피 | [github-profile-trophy](https://github.com/ryo-ma/github-profile-trophy) |
+| 🌊 물결 배너 | [capsule-render](https://github.com/kyechan99/capsule-render) |
+
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A56FF,100:FF7AC0&height=120&section=footer" width="100%" />
 
