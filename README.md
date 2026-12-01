@@ -6,6 +6,14 @@
 
 <img src="https://komarev.com/ghpvc/?username=kimjinseong02&label=Profile%20Views&color=8a56ff&style=flat" />
 
+<br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kimjinseong02/kimjinseong02/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kimjinseong02/kimjinseong02/output/github-contribution-grid-snake.svg" />
+  <img alt="잔디 먹는 뱀" src="https://raw.githubusercontent.com/kimjinseong02/kimjinseong02/output/github-contribution-grid-snake.svg" />
+</picture>
+
 </div>
 
 ---
@@ -67,19 +75,6 @@
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kimjinseong02&layout=compact&theme=radical&locale=kr)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=kimjinseong02&theme=radical&locale=ko)
-
-## 🐍 잔디 먹는 뱀
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kimjinseong02/kimjinseong02/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kimjinseong02/kimjinseong02/output/github-contribution-grid-snake.svg" />
-  <img alt="잔디 먹는 뱀" src="https://raw.githubusercontent.com/kimjinseong02/kimjinseong02/output/github-contribution-grid-snake.svg" />
-</picture>
-
-## 📫 Contact
-
-<a href="mailto:내이메일@example.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/kimjinseong02"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A56FF,100:FF7AC0&height=120&section=footer" width="100%" />
 
