@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=wave&color=auto&height=300&section=header&text=Welcome%20to%20Jinseong%27s%20Github&fontSize=55&fontAlignY=40" />
+<img src="welcome.gif" width="100%" />
 
-<img src="banner.png" width="700" />
+<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=700&size=22&duration=3000&pause=1000&color=FF7AC0&center=true&vCenter=true&width=500&lines=원광대학교+재학중인+김진성입니다+👋;컴퓨터소프트웨어공학과+2학년;깃허브로+코드와+하루를+기록해요" />
 
-### 원광대학교 재학중인 김진성입니다 👋
+<img src="https://komarev.com/ghpvc/?username=kimjinseong02&label=Profile%20Views&color=8a56ff&style=flat" />
 
 </div>
 
@@ -18,6 +18,8 @@
 - 🚴 취미: 자전거 타기, 등산, 게임
 - 🍓 좋아하는 음식: 딸기 디저트, 에그타르트
 
+<div align="center">
+
 ## 🛠️ Tech Stack
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
@@ -26,10 +28,13 @@
 ## 🧰 Tools
 
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Sourcetree](https://img.shields.io/badge/Sourcetree-0052CC?style=for-the-badge&logo=sourcetree&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+
+</div>
 
 ## 📅 To-Do
 
@@ -50,13 +55,32 @@
 | 👕 [iTshirt](https://github.com/kimjinseong02/iTshirt) | IT인을 위한 티셔츠 쇼핑몰 오픈소스 | Sourcetree, Visual Studio Code |
 | 🏃‍♂️ [강의실까지이동](https://github.com/kimjinseong02/windows-programming) | 학사모 장애물을 피해 강의실까지 가는 지각 피하기 게임 (팀 프로젝트, 기획 담당) | C#, Windows Forms |
 
-## 📊 깃허브 활동 통계
-
 <div align="center">
+
+## 🏆 GitHub Trophy
+
+<img src="https://github-profile-trophy.vercel.app/?username=kimjinseong02&theme=radical&no-frame=true&row=1&column=6" />
+
+## 📊 깃허브 활동 통계
 
 ![Jinseong's GitHub stats](https://github-readme-stats.vercel.app/api?username=kimjinseong02&show_icons=true&theme=radical&locale=kr)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kimjinseong02&layout=compact&theme=radical&locale=kr)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=kimjinseong02&theme=radical&locale=ko)
+
+## 🐍 잔디 먹는 뱀
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kimjinseong02/kimjinseong02/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kimjinseong02/kimjinseong02/output/github-contribution-grid-snake.svg" />
+  <img alt="잔디 먹는 뱀" src="https://raw.githubusercontent.com/kimjinseong02/kimjinseong02/output/github-contribution-grid-snake.svg" />
+</picture>
+
+## 📫 Contact
+
+<a href="mailto:내이메일@example.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/kimjinseong02"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A56FF,100:FF7AC0&height=120&section=footer" width="100%" />
 
 </div>
