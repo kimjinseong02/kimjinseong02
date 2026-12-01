@@ -52,9 +52,6 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=kimjinseong02&show_icons=true&hide_border=true&locale=kr&custom_title=김진성의%20깃허브%20활동" height="160" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kimjinseong02&layout=compact&hide_border=true&locale=kr&custom_title=많이%20쓴%20언어" height="160" />
-
 <img src="https://streak-stats.demolab.com?user=kimjinseong02&hide_border=true&locale=ko" />
 
 </div>
