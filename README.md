@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=wave&color=auto&height=300&section=header&text=Welcome%20to%20Jinseong%27s%20Github&fontSize=55&fontAlignY=40" />
+
 <img src="banner.png" width="700" />
 
 ### 원광대학교 재학중인 김진성입니다 👋
@@ -52,6 +54,9 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=kimjinseong02&hide_border=true&locale=ko" />
+![Jinseong's GitHub stats](https://github-readme-stats.vercel.app/api?username=kimjinseong02&show_icons=true&theme=radical&locale=kr)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kimjinseong02&layout=compact&theme=radical&locale=kr)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=kimjinseong02&theme=radical&locale=ko)
 
 </div>
